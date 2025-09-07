@@ -3,7 +3,7 @@ apply plugin: 'com.android.application'
 android {
     namespace 'fr.dzx.audiosource'
 
-    signingConfigs {
+    /*signingConfigs {
         release {
             def keystorePropertiesFile = rootProject.file("keystore.properties")
             def keystoreProperties = new Properties()
@@ -14,7 +14,7 @@ android {
             keyAlias keystoreProperties['keyAlias']
             keyPassword keystoreProperties['keyPassword']
         }
-    }
+    }*/
 
     defaultConfig {
         applicationId "fr.dzx.audiosource"
@@ -25,7 +25,7 @@ android {
         versionName '1.4'
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
-        signingConfig signingConfigs.release
+        /*signingConfig signingConfigs.release*/
 
         vectorDrawables {
           useSupportLibrary true
